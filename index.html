@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>José Pión | Artista Visual</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        José Pión
+    </div>
+
+    <nav>
+        <ul>
+            <li><a onclick="showSection('inicio')">Inicio</a></li>
+            <li><a onclick="showSection('sobre-mi')">Sobre mí</a></li>
+            <li><a onclick="showSection('galeria')">Obras</a></li>
+            <li><a onclick="showSection('proceso')">Proceso Creativo</a></li>
+            <li><a onclick="showSection('exposiciones')">Trayectoria</a></li>
+            <li><a onclick="showSection('contacto')">Contacto</a></li>
+        </ul>
+    </nav>
+
+</header>
+
+<!-- INICIO -->
+<section id="inicio" class="hero">
+
+    <div class="hero-content">
+
+        <h1>José Pión</h1>
+
+        <h2>Artista Visual Multidisciplinario</h2>
+
+        <p>
+            A través de la pintura, la escultura y los medios audiovisuales,
+            exploro nuevas formas de expresión artística que conectan con la
+            memoria, la emoción y la experiencia humana.
+        </p>
+
+        <a class="btn" onclick="showSection('galeria')">
+            Explorar Obras
+        </a>
+
+    </div>
+
+</section>
+
+<!-- SOBRE MÍ -->
+<section id="sobre-mi">
+
+    <div class="sobre-mi-container">
+
+        <img src="imgs/josepion.png" alt="José Pión">
+
+        <div class="sobre-mi-texto">
+
+    <p>
+        José Pión desarrolla una práctica artística multidisciplinaria que abarca la pintura,
+        la escultura y los medios audiovisuales. Su obra propone espacios de reflexión y diálogo
+        en torno a la memoria, la identidad y la experiencia humana.
+    </p>
+
+    <p class="bio-secundaria">
+        Actualmente reside y trabaja en Santo Domingo, donde desarrolla su proceso creativo y
+        presenta ocasionalmente sus proyectos en espacios independientes y alternativos.
+        Desde una perspectiva íntima y crítica, su trabajo explora temas vinculados a la identidad,
+        la transformación y la relación del ser humano con un entorno en permanente cambio.
+    </p>
+
+</div>
+
+    </div>
+
+</section>
+
+<!-- GALERÍA -->
+<section id="galeria">
+
+    <div class="carousel-container">
+
+    <button class="arrow left" onclick="scrollGal(-1)">‹</button>
+
+    <div class="carousel-wrapper">
+
+        <div class="galeria-grid" id="galeriaTrack">
+
+            <img src="imgs/obra1.png">
+            <img src="imgs/obra2.png">
+            <img src="imgs/obra3.png">
+            <img src="imgs/obra4.png">
+            <img src="imgs/obra5.png">
+            <img src="imgs/obra6.png">
+
+        </div>
+
+    </div>
+
+    <button class="arrow right" onclick="scrollGal(1)">›</button>
+
+</div>
+
+</section>
+
+<!-- PROCESO CREATIVO -->
+<section id="proceso">
+
+    <h2>Proceso Creativo</h2>
+
+    <p>
+        Mi proceso artístico nace de la observación, la experimentación y la exploración de ideas
+        que evolucionan a través del tiempo. Cada obra es el resultado de un diálogo entre la
+        emoción y la técnica.
+    </p>
+
+</section>
+
+<!-- EXPOSICIONES -->
+<!-- TRAYECTORIA -->
+<section id="exposiciones">
+
+
+    <div class="trayectoria">
+
+        <h3>Premios</h3>
+
+        <div class="item">
+            <span class="anio">2007</span>
+            <p>Premio en la categoría Performance. Bienal Nacional de Artes Visuales (MAM).</p>
+        </div>
+
+        <div class="item">
+            <span class="anio">2006</span>
+            <p>Primer Lugar. Concurso Internacional de Pintura Casa de Teatro, Santo Domingo, República Dominicana.</p>
+        </div>
+
+        <div class="item">
+            <span class="anio">2005</span>
+            <p><em>Veo</em>. La Casa del Tostado, Zona Colonial, Santo Domingo.</p>
+        </div>
+
+        <div class="item">
+            <span class="anio">2004</span>
+            <p>Mención de Honor. Concurso "Miradas", Fundación Jorge Alió. Santo Domingo, República Dominicana.</p>
+        </div>
+
+
+        <h3>Exposiciones Individuales</h3>
+
+        <div class="item">
+            <span class="anio">2012</span>
+            <p><em>Leyendo la historia al revés</em>. Centro de la Imagen, Santo Domingo.</p>
+        </div>
+
+        <div class="item">
+            <span class="anio">2011</span>
+            <p><em>Travesías</em>. Embajada de Francia, Santo Domingo.</p>
+        </div>
+
+        <div class="item">
+            <span class="anio">2009</span>
+            <p><em>Rodante</em>. Centro Cultural de España, Santo Domingo. (Animación artística).</p>
+        </div>
+
+        <div class="item">
+            <span class="anio">2005</span>
+            <p><em>Veo</em>. La Casa del Tostado, Zona Colonial, Santo Domingo.</p>
+        </div>
+
+        <div class="item">
+            <span class="anio">2004</span>
+            <p><em>25 Dinamos</em>. Casa de Cultura, Puerto Plata.</p>
+        </div>
+
+
+        <h3>Exposiciones Colectivas</h3>
+
+        <div class="item">
+            <span class="anio">2023</span>
+            <p>XXX Bienal Nacional de Artes Visuales, Santo Domingo, República Dominicana.</p>
+        </div>
+
+        <div class="item">
+            <span class="anio">2022</span>
+            <p><em>Generaciones</em>. RPC Art Studio.</p>
+        </div>
+
+        <div class="item">
+            <span class="anio">2008</span>
+            <p><em>Exhibición Lejos de Casa</em>. Centro Cultural del BID, Washington D. C., Estados Unidos.</p>
+        </div>
+
+        <div class="item">
+            <span class="anio">2007</span>
+            <p><em>Salón del Dibujo de Santo Domingo 2007</em>. Museo de Arte Moderno (MAM).</p>
+        </div>
+
+        <div class="item">
+            <span class="anio">2006</span>
+            <p>Primer Lugar. Concurso Internacional de Pintura Casa de Teatro, Santo Domingo, República Dominicana.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+
+    <h2>Contacto</h2>
+
+    <p>Email: josepion6@gmail.com</p>
+    <p>Instagram: @josepionart</p>
+
+</section>
+
+<!-- JS PARA CAMBIAR SECCIONES -->
+<script>
+function showSection(id) {
+
+    let sections = document.querySelectorAll("section");
+
+    sections.forEach(sec => {
+        sec.style.display = "none";
+    });
+
+    document.getElementById(id).style.display = "block";
+}
+
+// Mostrar inicio por defecto
+window.onload = function () {
+    showSection("inicio");
+}
+</script>
+
+<script>
+let galIndex = 0;
+
+function scrollGal(dir) {
+    const track = document.getElementById("galeriaTrack");
+    const images = track.querySelectorAll("img");
+
+    galIndex += dir;
+
+    if (galIndex < 0) galIndex = 0;
+    if (galIndex > images.length - 1) galIndex = images.length - 1;
+
+    track.style.transform = `translateX(-${galIndex * 100}%)`;
+}
+</script>
+
+</body>
+
+</html>

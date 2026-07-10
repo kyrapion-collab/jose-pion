@@ -1,0 +1,402 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =======================
+   BODY + FONDO ARTÍSTICO
+======================= */
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: #747272;
+    line-height: 1.6;
+
+    background: #f3f3f3;
+    overflow-x: hidden;
+}
+
+/* 📄 textura tipo papel */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("https://www.transparenttextures.com/patterns/paper-fibers.png");
+    opacity: 0.22;
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* 🌫️ glow artístico suave */
+body::after {
+    content: "";
+    position: fixed;
+    width: 500px;
+    height: 500px;
+    top: -100px;
+    left: -100px;
+    background: radial-gradient(circle, rgba(139,115,85,0.25), transparent 70%);
+    filter: blur(60px);
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* =======================
+   TIPOGRAFÍA GLOBAL LIMPIA
+======================= */
+
+h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 3px;
+    color: #666;
+}
+
+h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 2px;
+    color: #666;
+}
+
+.logo {
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 2px;
+    color: #666;
+}
+
+p {
+    font-size: 15px;
+    color: #777;
+    font-weight: 300;
+}
+
+/* =======================
+   SECCIONES
+======================= */
+
+section {
+    padding: 40px 20px 70px;
+    max-width: 1100px;
+    margin: 0 auto;
+
+    display: none;
+
+    animation: fadeIn .8s ease;
+}
+
+section.active {
+    display: block;
+}
+
+/* =======================
+   HEADER / NAV
+======================= */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 40px;
+
+    background: rgba(255,255,255,0.75);
+    backdrop-filter: blur(12px);
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    color: #6d5d5d;
+    font-weight: 400;
+    letter-spacing: 0.3px;
+    cursor: pointer;
+}
+
+nav a:hover {
+    color: #8b7355;
+}
+
+/* =======================
+   HERO
+======================= */
+
+.hero {
+    min-height: calc(100vh - 80px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+
+    padding-top: 180px;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 450px;
+    height: 450px;
+    background: radial-gradient(circle, rgba(139,115,85,0.25), transparent 70%);
+    filter: blur(50px);
+    z-index: 0;
+}
+
+.hero-content {
+    max-width: 700px;
+    margin: 0 auto;
+    animation: fadeIn 1.2s ease;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+
+    position: relative;
+    z-index: 2;
+}
+
+.hero-content p {
+    max-width: 600px;
+    margin: 0 auto 30px;
+    color: #928f8f;
+}
+
+/* =======================
+   SOBRE MÍ
+======================= */
+
+.sobre-mi-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    text-align: left;
+}
+
+.sobre-mi-container img {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    object-position: 50% 20%; /* 👈 CLAVE */
+
+    border-radius: 50%;
+    display: block;
+    flex-shrink: 0;
+
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.sobre-mi-texto {
+    max-width: 600px;
+    color: #666;
+    line-height: 1.9;
+}
+
+.sobre-mi-texto p {
+    font-size: 14px;
+    font-weight: 300;
+    letter-spacing: 0.3px;
+    color: #777;
+    margin-bottom: 18px;
+}
+
+.bio-secundaria {
+    color: #969696;
+    font-size: 13px;
+    line-height: 2;
+}
+
+/* =======================
+   BOTÓN
+======================= */
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+
+    background: #6b645d; /* tono suave beige/museo */
+    color: #ffffff;
+
+    text-decoration: none;
+    border-radius: 6px;
+
+    transition: 0.3s ease;
+    cursor: pointer;
+
+    letter-spacing: 1px;
+}
+
+.btn:hover {
+    background: #be6318; /* un poquito más oscuro pero sutil */
+    transform: translateY(-2px);
+}
+
+/* =======================
+   GALERÍA
+======================= */
+.carousel-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* ventana del carrusel */
+.carousel-wrapper {
+    overflow: hidden;
+    width: 500px;
+}
+
+/* imágenes */
+.galeria-grid {
+    display: flex;
+    transition: transform 0.4s ease;
+}
+
+.galeria-grid img {
+    min-width: 100%;
+    height: 400px;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+/* flechas FUERA */
+.arrow {
+    background: rgba(255,255,255,0.8);
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.arrow:hover {
+    transform: scale(1.1);
+}
+/* =======================
+   TRAYECTORIA
+======================= */
+
+.trayectoria {
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.trayectoria h3 {
+    font-size: 15px;
+    font-weight: 500;
+    color: #5f5f5f;
+    margin: 45px 0 25px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border-bottom: 1px solid rgba(0,0,0,0.08);
+    padding-bottom: 8px;
+}
+
+.item {
+    display: grid;
+    grid-template-columns: 70px 1fr;
+    gap: 25px;
+    margin-bottom: 22px;
+}
+
+.anio {
+    font-size: 13px;
+    font-weight: 500;
+    color: #9a8f84;
+    letter-spacing: 1px;
+}
+
+.item p {
+    font-size: 13px;
+    line-height: 1.9;
+    color: #767676;
+    margin: 0;
+    font-weight: 300;
+}
+
+.item em {
+    font-style: italic;
+    color: #555;
+}
+
+@media (max-width: 768px) {
+
+    .item {
+        grid-template-columns: 1fr;
+        gap: 6px;
+    }
+
+    .anio {
+        font-size: 12px;
+    }
+
+}
+
+/* =======================
+   ANIMACIONES
+======================= */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =======================
+   RESPONSIVE
+======================= */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .sobre-mi-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .sobre-mi-container img {
+        width: 220px;
+    }
+}
